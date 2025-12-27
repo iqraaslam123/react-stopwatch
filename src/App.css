@@ -1,0 +1,134 @@
+/* General Reset and Background */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: white;
+}
+
+/* Glassmorphism Container */
+.main.container {
+  background: rgba(255, 255, 255, 0.06); /* slightly lighter */
+  backdrop-filter: blur(12px); /* smoother blur */
+  border: 1px solid rgba(255, 255, 255, 0.15); /* slightly stronger border */
+  padding: 3rem 2.5rem;
+  border-radius: 28px; /* slightly rounder */
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6); /* deeper shadow */
+  text-align: center;
+  width: 360px;
+  animation: fadeIn 0.8s ease-out forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+
+.main.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 35px 70px -10px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 25px 50px -12px rgb(251, 249, 249);
+}
+
+/* Typography */
+.heading {
+  font-size: 1.8rem;
+  font-weight: 300;
+  margin-bottom: 1.8rem;
+  letter-spacing: 1px;
+  opacity: 0.85;
+  color: #f0f0f0;
+  font-weight: bold;
+  
+}
+
+.sub-heading {
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin: 1.8rem 0;
+  font-variant-numeric: tabular-nums;
+  color: #00d2ff;
+  text-shadow: 0 0 25px rgba(0, 210, 255, 0.35);
+  transition: text-shadow 0.3s ease, color 0.3s ease;
+}
+
+
+.sub-heading:hover {
+  text-shadow: 0 0 35px rgba(0, 210, 255, 0.6);
+  color: #33e0ff;
+}
+
+/* Button Group Layout */
+.btns {
+  display: flex;
+  gap: 14px; /* slightly more spacing */
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+/* Base Button Styles */
+button {
+  padding: 12px 26px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  outline: none;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Specific Button Colors */
+.start {
+  background: #00d2ff;
+  color: #000;
+  box-shadow: 0 5px 15px rgba(0, 210, 255, 0.4);
+}
+
+.start:hover {
+  background: #33e0ff;
+  box-shadow: 0 8px 25px rgba(0, 210, 255, 0.5);
+}
+
+.stop {
+  background: #ff4b2b;
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 75, 43, 0.4);
+}
+
+.stop:hover {
+  background: #ff6a50;
+  box-shadow: 0 8px 25px rgba(255, 75, 43, 0.5);
+}
+
+.reset {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  box-shadow: 0 5px 10px rgba(255, 255, 255, 0.1);
+}
+
+.reset:hover {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.15);
+  color: #00d2ff;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
